@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 108" width="320" height="82" role="img" aria-label="sysyqy">
+  <style>
+    .sig {
+      fill: none;
+      stroke: #F0F6FC;
+      stroke-width: 2.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 1200;
+      stroke-dashoffset: 1200;
+      animation: draw 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .dot {
+      fill: #2997FF;
+      opacity: 0;
+      animation: pop 0.45s ease-out 1.85s forwards;
+    }
+    @keyframes draw {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pop {
+      from { opacity: 0; transform: scale(0.4); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sig { stroke-dashoffset: 0; animation: none; }
+      .dot { opacity: 1; animation: none; }
+    }
+  </style>
+  <!-- s -->
+  <path class="sig" d="M 106 41 C 94 34, 78 41, 82 50 C 86 58, 108 55, 107 66 C 106 74, 88 76, 80 68"/>
+  <!-- y -->
+  <path class="sig" style="animation-delay:0.22s" d="M 122 44 C 122 58, 126 69, 136 69 C 145 69, 151 56, 154 44 C 151 64, 146 86, 137 95 C 130 101, 124 95, 128 86 C 133 75, 150 67, 163 58"/>
+  <!-- s -->
+  <path class="sig" style="animation-delay:0.52s" d="M 192 41 C 180 34, 164 41, 168 50 C 172 58, 194 55, 193 66 C 192 74, 174 76, 166 68"/>
+  <!-- y -->
+  <path class="sig" style="animation-delay:0.74s" d="M 208 44 C 208 58, 212 69, 222 69 C 231 69, 237 56, 240 44 C 237 64, 232 86, 223 95 C 216 101, 210 95, 214 86 C 219 75, 236 67, 249 58"/>
+  <!-- q -->
+  <path class="sig" style="animation-delay:1.02s" d="M 284 48 C 279 38, 263 39, 257 50 C 252 60, 258 71, 270 70 C 279 69, 285 57, 287 44 C 284 64, 280 84, 277 96 C 283 87, 293 74, 302 62"/>
+  <!-- y + flourish -->
+  <path class="sig" style="animation-delay:1.32s" d="M 304 44 C 304 58, 308 69, 318 69 C 327 69, 333 56, 336 44 C 333 64, 327 86, 317 95 C 310 101, 303 95, 309 86 C 316 76, 336 70, 354 66"/>
+  <circle class="dot" cx="364" cy="65" r="3.4" style="transform-origin:364px 65px"/>
+</svg>

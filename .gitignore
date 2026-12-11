@@ -1,0 +1,6 @@
+# 本地报告与临时文件不提交至公开仓库
+reports/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
