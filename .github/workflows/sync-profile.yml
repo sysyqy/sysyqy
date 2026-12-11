@@ -2,8 +2,10 @@ name: Sync GitHub Profile Projects & Stars
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [repo-updated]
 
 permissions:
   contents: write
@@ -20,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync live repos, stars and SVG cards
+      - name: Sync live repos and stars
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/sync_profile.py

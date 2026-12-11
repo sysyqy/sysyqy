@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 32" width="122" height="32" role="img" aria-label="Repositories">
+  <rect x="0.5" y="0.5" width="121" height="31" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <g transform="translate(12, 9)" fill="none" stroke="#1F2328" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3A1.5 1.5 0 014 1.5h8v10H4A1.5 1.5 0 002.5 13V3z"/><path d="M2.5 11.5A1.5 1.5 0 014 10h8"/></g>
+  <text x="33" y="20.5" fill="#1F2328" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Repositories</text>
+</svg>
