@@ -1,60 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="sysyqy - 既然随时都可以开始，那为什么不是现在">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230" role="img" aria-label="sysyqy — 一切优秀的作品，皆始于一个敢迈出的开始，绝非一步到位的构想。">
 <defs>
-  <linearGradient id="glassFill" x1="0" y1="0" x2="0.35" y2="1">
-    <stop offset="0" stop-color="#22272e" stop-opacity=".82"/>
-    <stop offset=".55" stop-color="#1c2128" stop-opacity=".78"/>
-    <stop offset="1" stop-color="#161b22" stop-opacity=".72"/>
+  <linearGradient id="glassFill" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#262c36" stop-opacity=".88"/>
+    <stop offset=".55" stop-color="#1e242c" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#171c24" stop-opacity=".72"/>
   </linearGradient>
   <linearGradient id="mirrorEdge" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
-    <stop offset=".45" stop-color="#8b949e" stop-opacity=".28"/>
-    <stop offset="1" stop-color="#484f58" stop-opacity=".18"/>
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".42"/>
+    <stop offset=".42" stop-color="#c9d1d9" stop-opacity=".2"/>
+    <stop offset="1" stop-color="#484f58" stop-opacity=".12"/>
   </linearGradient>
-  <radialGradient id="coolAura" cx="0.28" cy="0.18" r="0.9">
-    <stop offset="0" stop-color="#3d5a80" stop-opacity=".34"/>
-    <stop offset=".55" stop-color="#2a3a52" stop-opacity=".12"/>
-    <stop offset="1" stop-color="#161b22" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="pillFill" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#30363d" stop-opacity=".9"/>
-    <stop offset="1" stop-color="#21262d" stop-opacity=".82"/>
-  </linearGradient>
-  <linearGradient id="innerGlow" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+  <linearGradient id="innerHi" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
     <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
   </linearGradient>
-  <filter id="softShadow" x="-10%" y="-20%" width="120%" height="150%">
-    <feDropShadow dx="0" dy="12" stdDeviation="26" flood-color="#010409" flood-opacity=".5"/>
+  <linearGradient id="pillFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#303740" stop-opacity=".92"/>
+    <stop offset="1" stop-color="#222832" stop-opacity=".82"/>
+  </linearGradient>
+
+  <radialGradient id="auraBlue" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2f4d72" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#2f4d72" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraSilver" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#454b55" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#454b55" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#463f5c" stop-opacity=".4"/>
+    <stop offset="1" stop-color="#463f5c" stop-opacity="0"/>
+  </radialGradient>
+
+  <filter id="blurAura" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="blurHi" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="drop" x="-10%" y="-20%" width="120%" height="150%">
+    <feDropShadow dx="0" dy="10" stdDeviation="22" flood-color="#010409" flood-opacity=".5"/>
   </filter>
-  <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
-  <clipPath id="panelClip"><rect x="28" y="28" width="1144" height="304" rx="24"/></clipPath>
+  <clipPath id="frame"><rect x="12" y="12" width="936" height="206" rx="28"/></clipPath>
 </defs>
+
 <style>
   .enter{animation:rise .8s cubic-bezier(.16,1,.3,1)}
   .d0{animation-delay:0s}.d1{animation-delay:.08s}.d2{animation-delay:.16s}
   .p1{animation-delay:.24s}.p2{animation-delay:.32s}.p3{animation-delay:.40s}.p4{animation-delay:.48s}
-  .aura{animation:breathe 9s ease-in-out infinite}
-  .edgeflow{stroke-dasharray:200 2900;animation:edge 12s linear infinite}
-  @keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
-  @keyframes breathe{0%,100%{opacity:.45}50%{opacity:.66}}
-  @keyframes edge{from{stroke-dashoffset:0}to{stroke-dashoffset:-2900}}
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+  .aura{animation:breathe 11s ease-in-out infinite}
+  .flow{stroke-dasharray:170 3300;animation:flow 12s linear infinite}
+  @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes breathe{0%,100%{opacity:.68}50%{opacity:1}}
+  @keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-3470}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.flow{opacity:0}}
 </style>
 
-<g class="enter d0" filter="url(#softShadow)">
-  <rect x="28" y="28" width="1144" height="304" rx="24" fill="url(#glassFill)"/>
-</g>
-<g clip-path="url(#panelClip)">
-  <rect class="aura" x="28" y="28" width="1144" height="304" fill="url(#coolAura)"/>
-  <rect x="28" y="28" width="1144" height="70" fill="url(#innerGlow)" opacity=".5" filter="url(#softBlur)"/>
-  <rect class="edgeflow" x="28.75" y="28.75" width="1142.5" height="302.5" rx="23.5" fill="none" stroke="#c9d1d9" stroke-opacity=".5" stroke-width="1.2"/>
-  <text class="enter d1" x="72" y="176" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Roboto,Helvetica,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="1">sysyqy</text>
-  <text class="enter d2" x="74" y="228" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="400">既然随时都可以开始，那为什么不是现在</text>
+<rect x="12" y="12" width="936" height="206" rx="28" fill="#0d1117"/>
+<g clip-path="url(#frame)">
+  <g filter="url(#blurAura)">
+    <ellipse class="aura" cx="230" cy="52" rx="330" ry="150" fill="url(#auraBlue)"/>
+    <ellipse class="aura" cx="720" cy="180" rx="360" ry="150" fill="url(#auraSilver)"/>
+    <ellipse class="aura" cx="560" cy="40" rx="240" ry="130" fill="url(#auraViolet)"/>
+  </g>
 
-  <g class="enter p1"><rect x="788" y="117" width="162" height="54" rx="16" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="869" y="151" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="500" text-anchor="middle">脚本</text></g>
-  <g class="enter p2"><rect x="970" y="117" width="162" height="54" rx="16" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="1051" y="151" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="500" text-anchor="middle">教程</text></g>
-  <g class="enter p3"><rect x="788" y="189" width="162" height="54" rx="16" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="869" y="223" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="500" text-anchor="middle">笔记</text></g>
-  <g class="enter p4"><rect x="970" y="189" width="162" height="54" rx="16" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="1051" y="223" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="500" text-anchor="middle">工具清单</text></g>
+  <g class="enter d0">
+    <g filter="url(#drop)"><rect x="14" y="14" width="932" height="202" rx="27" fill="url(#glassFill)"/></g>
+    <rect x="14" y="14" width="932" height="46" rx="27" fill="url(#innerHi)" opacity=".9" filter="url(#blurHi)"/>
+    <rect x="14.75" y="14.75" width="930.5" height="200.5" rx="26.5" fill="none" stroke="url(#mirrorEdge)" stroke-width="1.5"/>
+    <rect class="flow" x="14.75" y="14.75" width="930.5" height="200.5" rx="26.5" fill="none" stroke="#f5f5f7" stroke-opacity=".5" stroke-width="1.5"/>
+  </g>
+
+  <text class="enter d1" x="56" y="102" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Roboto,Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1.2">sysyqy</text>
+  <g class="enter d2" fill="#86868b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0.6">
+    <text x="57" y="132">一切优秀的作品，皆始于一个敢迈出的开始，</text>
+    <text x="57" y="152">绝非一步到位的构想。</text>
+  </g>
+
+  <g class="enter p1"><rect x="662" y="76" width="110" height="42" rx="21" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="717" y="102" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">脚本</text></g>
+  <g class="enter p2"><rect x="788" y="76" width="110" height="42" rx="21" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="843" y="102" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">教程</text></g>
+  <g class="enter p3"><rect x="662" y="126" width="110" height="42" rx="21" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="717" y="152" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">笔记</text></g>
+  <g class="enter p4"><rect x="788" y="126" width="110" height="42" rx="21" fill="url(#pillFill)" stroke="url(#mirrorEdge)" stroke-width="1"/><text x="843" y="152" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">工具清单</text></g>
 </g>
-<rect x="28.5" y="28.5" width="1143" height="303" rx="24" fill="none" stroke="url(#mirrorEdge)" stroke-width="1"/>
 </svg>
