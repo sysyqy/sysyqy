@@ -1,11 +1,27 @@
 {
   "username": "sysyqy",
   "exclude_repos": ["sysyqy", "sysyqy.github.io"],
-  "max_repos": 12,
+  "max_repos": 16,
+  "category_rules": [
+    {
+      "name": "AI 与工作流",
+      "topics": ["ai", "ai-workflow", "agent", "agents", "llm", "prompt", "prompt-engineering", "claude-code", "codex", "antigravity"]
+    },
+    {
+      "name": "工具与脚本",
+      "topics": ["tool", "tools", "cli", "script", "scripts", "utility", "desktop", "automation", "windows"]
+    },
+    {
+      "name": "教程与笔记",
+      "topics": ["guide", "guides", "tutorial", "notes", "docs", "learning", "awesome"]
+    }
+  ],
+  "default_category": "工具与脚本",
   "featured_overrides": {
     "ai-workflow": {
       "description": "跨 AI 统一协作工作流框架，单一真相源覆盖 7+ 工具与 L0–L3 审批刹车",
-      "language": "PowerShell"
+      "language": "PowerShell",
+      "category": "AI 与工作流"
     }
   }
 }
