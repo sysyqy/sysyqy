@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="assets/signature-light.svg?v=1">
-  <img src="assets/signature-light.svg?v=1" alt="sysyqy" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/signature-light.png">
+  <img src="assets/signature-universal.png" alt="sysyqy" width="300">
 </picture>
 
 一切优秀的作品，皆始于一个敢迈出的开始，绝非一步到位的构想。
@@ -19,9 +19,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,powershell,bash,html,css,js,ts,nodejs,git,github,githubactions,vscode&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,powershell,bash,html,css,js,ts,nodejs,git,github,githubactions,vscode&theme=light">
-  <img src="https://skillicons.dev/icons?i=py,powershell,bash,html,css,js,ts,nodejs,git,github,githubactions,vscode&theme=light" alt="Skills" height="38">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.png">
+  <img src="assets/skills-dark.png" alt="Skills" height="38">
 </picture>
 
 </div>
