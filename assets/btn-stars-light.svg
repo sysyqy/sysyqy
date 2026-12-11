@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 32" width="84" height="32" role="img" aria-label="Stars">
-  <rect x="0.5" y="0.5" width="83" height="31" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
-  <g transform="translate(12, 9)" fill="none" stroke="#1F2328" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 1.5l1.7 3.5 3.8.6-2.8 2.7.7 3.8L7 10.3 3.6 12.1l.7-3.8-2.8-2.7 3.8-.6L7 1.5z"/></g>
-  <text x="33" y="20.5" fill="#1F2328" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Stars</text>
-</svg>
