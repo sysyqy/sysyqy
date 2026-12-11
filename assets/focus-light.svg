@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 152" width="960" height="152" role="img" aria-label="方向与沉淀">
+  <rect x="0" y="0" width="304" height="152" rx="16" fill="#F5F5F7"/>
+  <rect x="0.5" y="0.5" width="303" height="151" rx="15.5" fill="none" stroke="rgba(0,0,0,0.05)" stroke-width="1"/>
+  <g transform="translate(24,24)" fill="none" stroke="#1D1D1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="14" rx="2.5"/><path d="M6.5 8.5l2.5 2-2.5 2M11 12.5h3"/></g>
+  <text x="280" y="38" fill="#86868B" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Consolas,monospace" font-size="11" font-weight="500" text-anchor="end">01</text>
+  <text x="24" y="76" fill="#1D1D1F" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600">实用项目 · Tools</text>
+  <text x="24" y="104" fill="#6E6E73" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="400">开源效率工具与跨 AI 工程脚手架，</text>
+  <text x="24" y="124" fill="#6E6E73" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="400">解决高频真实工作流痛点。</text>
+  <rect x="328" y="0" width="304" height="152" rx="16" fill="#F5F5F7"/>
+  <rect x="328.5" y="0.5" width="303" height="151" rx="15.5" fill="none" stroke="rgba(0,0,0,0.05)" stroke-width="1"/>
+  <g transform="translate(352,24)" fill="none" stroke="#1D1D1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5A1.5 1.5 0 014.5 3H10v14H4.5A1.5 1.5 0 013 15.5v-11z"/><path d="M17 4.5A1.5 1.5 0 0015.5 3H10v14h5.5a1.5 1.5 0 001.5-1.5v-11z"/></g>
+  <text x="608" y="38" fill="#86868B" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Consolas,monospace" font-size="11" font-weight="500" text-anchor="end">02</text>
+  <text x="352" y="76" fill="#1D1D1F" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600">学习资料 · Guides</text>
+  <text x="352" y="104" fill="#6E6E73" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="400">系统排障复盘、环境配置文档与</text>
+  <text x="352" y="124" fill="#6E6E73" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="400">可复现的工程实践教程。</text>
+  <rect x="656" y="0" width="304" height="152" rx="16" fill="#F5F5F7"/>
+  <rect x="656.5" y="0.5" width="303" height="151" rx="15.5" fill="none" stroke="rgba(0,0,0,0.05)" stroke-width="1"/>
+  <g transform="translate(680,24)" fill="none" stroke="#1D1D1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="5.5" height="5.5" rx="1.2"/><rect x="11.5" y="3" width="5.5" height="5.5" rx="1.2"/><rect x="3" y="11.5" width="5.5" height="5.5" rx="1.2"/><rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1.2"/></g>
+  <text x="936" y="38" fill="#86868B" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Consolas,monospace" font-size="11" font-weight="500" text-anchor="end">03</text>
+  <text x="680" y="76" fill="#1D1D1F" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600">扩展实验 · Sandbox</text>
+  <text x="680" y="104" fill="#6E6E73" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="400">读书笔记与新方向轻量实验区，</text>
+  <text x="680" y="124" fill="#6E6E73" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="400">保持克制、随时承接新想法。</text>
+</svg>
