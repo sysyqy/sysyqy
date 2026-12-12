@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.png">
-  <img src="assets/skills-dark.png" alt="Skills" height="38">
+  <img src="assets/skills-dark.png" alt="Skills" width="420">
 </picture>
 
 <br/><br/>
