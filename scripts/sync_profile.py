@@ -146,13 +146,13 @@ def build_banner_html(theme: str) -> str:
 <meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Dancing+Script:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
   html, body {{
     margin: 0;
     padding: 0;
     width: 760px;
-    height: 212px;
+    height: 196px;
     background: transparent;
     overflow: hidden;
     display: flex;
@@ -162,30 +162,30 @@ def build_banner_html(theme: str) -> str:
     -webkit-font-smoothing: antialiased;
   }}
   .main {{
-    font-family: 'Great Vibes', 'Dancing Script', 'Segoe Script', cursive;
-    font-size: 112px;
-    font-weight: 400;
-    line-height: 1.24;
+    font-family: 'Caveat', 'Segoe Script', cursive;
+    font-size: 118px;
+    font-weight: 700;
+    line-height: 1.04;
     letter-spacing: 2px;
     background: {main_grad};
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-    transform: rotate(-2.0deg);
+    transform: rotate(-1.6deg);
     filter: {glow};
-    padding: 4px 32px 18px;
+    padding: 4px 28px 10px;
   }}
   .sub {{
-    margin-top: -20px;
-    font-family: 'Caveat', 'Dancing Script', cursive;
-    font-size: 36px;
-    font-weight: 700;
+    margin-top: -10px;
+    font-family: 'Caveat', 'Segoe Script', cursive;
+    font-size: 38px;
+    font-weight: 600;
     line-height: 1.15;
-    letter-spacing: 1px;
+    letter-spacing: 1.2px;
     color: {sub_color};
     transform: rotate(-0.8deg);
     filter: {sub_glow};
-    padding: 0 16px 6px;
+    padding: 0 16px 4px;
   }}
 </style>
 </head>
@@ -513,9 +513,9 @@ def main() -> None:
     browser = find_browser()
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     if browser:
-        render_html_to_png(browser, build_banner_html("dark"), ASSETS_DIR / "banner-dark.png", 760, 212, 2)
-        render_html_to_png(browser, build_banner_html("light"), ASSETS_DIR / "banner-light.png", 760, 212, 2)
-        render_html_to_png(browser, build_banner_html("universal"), ASSETS_DIR / "banner-universal.png", 760, 212, 2)
+        render_html_to_png(browser, build_banner_html("dark"), ASSETS_DIR / "banner-dark.png", 760, 196, 2)
+        render_html_to_png(browser, build_banner_html("light"), ASSETS_DIR / "banner-light.png", 760, 196, 2)
+        render_html_to_png(browser, build_banner_html("universal"), ASSETS_DIR / "banner-universal.png", 760, 196, 2)
         render_html_to_png(
             browser,
             build_stats_panel_html(True, total_stars, commits, public_repos, total_forks, followers, lang_items),
