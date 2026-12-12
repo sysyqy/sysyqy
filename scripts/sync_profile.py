@@ -146,13 +146,13 @@ def build_banner_html(theme: str) -> str:
 <meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Kalam:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Dancing+Script:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
   html, body {{
     margin: 0;
     padding: 0;
-    width: 680px;
-    height: 152px;
+    width: 760px;
+    height: 212px;
     background: transparent;
     overflow: hidden;
     display: flex;
@@ -162,30 +162,30 @@ def build_banner_html(theme: str) -> str:
     -webkit-font-smoothing: antialiased;
   }}
   .main {{
-    font-family: 'Kalam', 'Caveat', 'Segoe Script', cursive;
-    font-size: 76px;
-    font-weight: 700;
-    line-height: 1.02;
-    letter-spacing: 0.5px;
+    font-family: 'Great Vibes', 'Dancing Script', 'Segoe Script', cursive;
+    font-size: 112px;
+    font-weight: 400;
+    line-height: 1.24;
+    letter-spacing: 2px;
     background: {main_grad};
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-    transform: rotate(-1.4deg);
+    transform: rotate(-2.0deg);
     filter: {glow};
-    padding: 0 16px;
+    padding: 4px 32px 18px;
   }}
   .sub {{
-    margin-top: 2px;
-    font-family: 'Caveat', 'Kalam', 'Segoe Script', cursive;
-    font-size: 32px;
+    margin-top: -20px;
+    font-family: 'Caveat', 'Dancing Script', cursive;
+    font-size: 36px;
     font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: 0.8px;
+    line-height: 1.15;
+    letter-spacing: 1px;
     color: {sub_color};
     transform: rotate(-0.8deg);
     filter: {sub_glow};
-    padding: 0 12px;
+    padding: 0 16px 6px;
   }}
 </style>
 </head>
@@ -513,9 +513,9 @@ def main() -> None:
     browser = find_browser()
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     if browser:
-        render_html_to_png(browser, build_banner_html("dark"), ASSETS_DIR / "banner-dark.png", 680, 156, 2)
-        render_html_to_png(browser, build_banner_html("light"), ASSETS_DIR / "banner-light.png", 680, 156, 2)
-        render_html_to_png(browser, build_banner_html("universal"), ASSETS_DIR / "banner-universal.png", 680, 156, 2)
+        render_html_to_png(browser, build_banner_html("dark"), ASSETS_DIR / "banner-dark.png", 760, 212, 2)
+        render_html_to_png(browser, build_banner_html("light"), ASSETS_DIR / "banner-light.png", 760, 212, 2)
+        render_html_to_png(browser, build_banner_html("universal"), ASSETS_DIR / "banner-universal.png", 760, 212, 2)
         render_html_to_png(
             browser,
             build_stats_panel_html(True, total_stars, commits, public_repos, total_forks, followers, lang_items),
@@ -570,7 +570,7 @@ def main() -> None:
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-    <img src="assets/banner-universal.png" alt="sysyqy — Serve the people" width="460">
+    <img src="assets/banner-universal.png" alt="sysyqy — Serve the people" width="540">
   </picture>
 </a>
 
@@ -584,24 +584,14 @@ def main() -> None:
   <img src="assets/skills-dark.png" alt="Skills" height="38">
 </picture>
 
-</div>
+<br/><br/>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-panel-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-panel-light.png">
+  <img src="assets/stats-panel-dark.png" alt="GitHub Stats and Most Used Languages" width="100%">
+</picture>
 
-### Projects
-
-<!-- PROJECTS:START -->
-{projects_block}
-<!-- PROJECTS:END -->
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-panel-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stats-panel-light.png">
-    <img src="assets/stats-panel-dark.png" alt="GitHub Stats and Most Used Languages" width="100%">
-  </picture>
 </div>
 """
 
