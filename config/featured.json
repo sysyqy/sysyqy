@@ -1,0 +1,34 @@
+{
+  "username": "sysyqy",
+  "exclude_repos": ["sysyqy", "sysyqy.github.io"],
+  "max_repos": 20,
+  "skill_icons": [
+    "py",
+    "powershell",
+    "bash",
+    "html",
+    "css",
+    "js",
+    "ts",
+    "nodejs",
+    "git",
+    "github",
+    "githubactions",
+    "vscode"
+  ],
+  "category_rules": [
+    {
+      "name": "AI 与工作流",
+      "topics": ["ai", "ai-workflow", "agent", "agents", "llm", "prompt", "prompt-engineering", "claude-code", "codex", "antigravity"]
+    },
+    {
+      "name": "工具与脚本",
+      "topics": ["tool", "tools", "cli", "script", "scripts", "utility", "desktop", "automation", "windows"]
+    },
+    {
+      "name": "教程与笔记",
+      "topics": ["guide", "guides", "tutorial", "notes", "note", "docs", "learning", "awesome"]
+    }
+  ],
+  "default_category": "工具与脚本"
+}
