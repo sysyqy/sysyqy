@@ -21,6 +21,8 @@
 <br/><br/>
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-panel-mobile-dark.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/stats-panel-mobile-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-panel-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-panel-light.png">
   <img src="assets/stats-panel-dark.png" alt="GitHub Stats and Most Used Languages" width="100%">
